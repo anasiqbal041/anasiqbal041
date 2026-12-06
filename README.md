@@ -41,22 +41,7 @@
 
 ---
 
-# ⚡ Tech Stack
 
-<div align="center">
-
-|  Frontend  |     Backend    |  Database  | DevOps |
-| :--------: | :------------: | :--------: | :----: |
-|    React   |     Node.js    |   MongoDB  | Docker |
-|   Next.js  |   Express.js   | PostgreSQL |   AWS  |
-| TypeScript |    REST APIs   |    Redis   |  Nginx |
-|  Tailwind  | Authentication |  Mongoose  |  Linux |
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,nodejs,express,mongodb,postgresql,redis,docker,aws,nginx,linux,git,github&perline=8&theme=dark"/>
-
-</div>
 
 
 
