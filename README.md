@@ -129,9 +129,7 @@ while (engineer.learn) {
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasiqbal041&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF8C00&text_color=E6EDF3&langs_count=8"/>
 
-<br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=anasiqbal041&theme=matrix&no-frame=true&margin-w=8&column=7&rank=SECRET,SSS,SS,S,AAA,AA,A"/>
 
 </div>
 
