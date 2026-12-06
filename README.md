@@ -125,9 +125,7 @@ while (engineer.learn) {
 
 <br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anasiqbal041&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF8C00&icon_color=FFD000&text_color=E6EDF3&include_all_commits=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasiqbal041&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FF8C00&text_color=E6EDF3&langs_count=8"/>
 
 
 
