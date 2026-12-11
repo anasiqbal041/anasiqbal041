@@ -117,37 +117,13 @@ while (engineer.learn) {
 
 ---
 
-# 📊 GitHub Analytics
 
-<div align="center">
-
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=anasiqbal041&theme=dark&hide_border=true&background=0D1117&ring=FF8C00&fire=FFD000&currStreakLabel=FF8C00&sideLabels=FF8C00&currStreakNum=FFD000&sideNums=FFB300"/>
-
-<br/>
 
 
 
 
 
 </div>
-
----
-
-# 🏆 Certifications
-
-<div align="center">
-
-`🐳 Docker Essentials` • `🐍 Python 101 for Data Science` • `☁️ Introduction to Cloud`
-
-**IBM Cognitive Class • 2024**
-
-<br/>
-
-`AWS` • `Kubernetes` • `Advanced DevOps` → **Currently Expanding**
-
-</div>
-
-
 # 🌐 Let's Connect
 
 <div align="center">
